@@ -1,5 +1,6 @@
 import { Sidebar } from "@/components/sidebar/Sidebar";
 import { About } from "@/components/sections/About";
+import { Services } from "@/components/sections/Services";
 
 export default function Home() {
   return (
@@ -8,7 +9,7 @@ export default function Home() {
       <div className="space-y-32 py-24">
         {/* Placeholder anchors so scroll-spy has something to track */}
         <About />
-        <section id="services" className="min-h-screen">Services placeholder</section>
+        <Services />
         <section id="experience" className="min-h-screen">Experience placeholder</section>
         <section id="projects" className="min-h-screen">Projects placeholder</section>
         <section id="testimonials" className="min-h-screen">Testimonials placeholder</section>
