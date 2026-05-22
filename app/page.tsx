@@ -3,6 +3,7 @@ import { About } from "@/components/sections/About";
 import { Services } from "@/components/sections/Services";
 import { Experience } from "@/components/sections/Experience";
 import { Projects } from "@/components/sections/Projects";
+import { Testimonials } from "@/components/sections/Testimonials";
 
 export default function Home() {
   return (
@@ -14,7 +15,7 @@ export default function Home() {
         <Services />
         <Experience />
         <Projects />
-        <section id="testimonials" className="min-h-screen">Testimonials placeholder</section>
+        <Testimonials />
         <section id="contact" className="min-h-screen">Contact placeholder</section>
       </div>
     </main>
