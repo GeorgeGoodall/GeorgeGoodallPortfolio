@@ -10,8 +10,7 @@ export default function Home() {
   return (
     <main className="mx-auto max-w-screen-xl px-6 lg:px-12 lg:grid lg:grid-cols-[5fr_7fr] lg:gap-16">
       <Sidebar />
-      <div className="space-y-32 py-24">
-        {/* Placeholder anchors so scroll-spy has something to track */}
+      <div className="space-y-24 lg:py-24">
         <About />
         <Services />
         <Experience />
