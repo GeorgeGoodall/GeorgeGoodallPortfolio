@@ -7,12 +7,13 @@ export function Sidebar() {
   return (
     <aside className="lg:sticky lg:top-0 lg:h-screen lg:max-h-screen lg:py-24 flex flex-col justify-between py-12">
       <div>
-        <div className="flex items-center gap-5 mb-6">
+        <div className="flex items-center gap-5">
           <div className="relative w-20 h-20 shrink-0 rounded-full overflow-hidden">
             <Image
               src="/images/profilePic.jpeg"
               alt={PROFILE.name}
               fill
+              sizes="80px"
               className="object-cover"
             />
           </div>
