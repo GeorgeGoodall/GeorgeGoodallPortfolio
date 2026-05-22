@@ -14,6 +14,7 @@ export function Sidebar() {
               alt={PROFILE.name}
               fill
               sizes="80px"
+              priority
               className="object-cover"
             />
           </div>
