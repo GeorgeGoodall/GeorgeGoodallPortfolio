@@ -1,11 +1,18 @@
+import { Sidebar } from "@/components/sidebar/Sidebar";
+
 export default function Home() {
   return (
-    <main className="min-h-screen p-12">
-      <h1 className="font-serif text-6xl text-text">George Goodall</h1>
-      <p className="font-sans text-text-muted mt-4">
-        Senior full-stack developer building AI-powered products.
-      </p>
-      <p className="font-mono text-accent mt-4 text-sm">scaffolding works.</p>
+    <main className="mx-auto max-w-screen-xl px-6 lg:px-12 lg:grid lg:grid-cols-[5fr_7fr] lg:gap-16">
+      <Sidebar />
+      <div className="space-y-32 py-24">
+        {/* Placeholder anchors so scroll-spy has something to track */}
+        <section id="about" className="min-h-screen">About placeholder</section>
+        <section id="services" className="min-h-screen">Services placeholder</section>
+        <section id="experience" className="min-h-screen">Experience placeholder</section>
+        <section id="projects" className="min-h-screen">Projects placeholder</section>
+        <section id="testimonials" className="min-h-screen">Testimonials placeholder</section>
+        <section id="contact" className="min-h-screen">Contact placeholder</section>
+      </div>
     </main>
   );
 }
