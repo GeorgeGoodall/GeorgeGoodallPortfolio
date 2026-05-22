@@ -36,11 +36,11 @@ export function Contact() {
       <SectionHeader id="contact-title" label="Contact" title="Let's build something." />
       <p className="text-text-muted leading-relaxed max-w-2xl mb-8">
         Currently taking on select freelance engagements — AI integrations, full-stack SaaS, and
-        senior consulting. Drop me a line and I'll get back to you within a day or two. Or reach
+        senior consulting. Drop me a line and I&apos;ll get back to you within a day or two. Or reach
         me directly at{" "}
         <a
           href={`mailto:${PROFILE.email}`}
-          className="text-text underline decoration-accent underline-offset-4 hover:text-accent"
+          className="text-text underline decoration-accent underline-offset-4 hover:text-accent rounded focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
         >
           {PROFILE.email}
         </a>
@@ -100,7 +100,7 @@ export function Contact() {
 
         <p aria-live="polite" className="text-sm">
           {status === "success" && (
-            <span className="text-accent">Thanks — I'll be in touch shortly.</span>
+            <span className="text-accent">Thanks — I&apos;ll be in touch shortly.</span>
           )}
           {status === "error" && (
             <span className="text-accent">

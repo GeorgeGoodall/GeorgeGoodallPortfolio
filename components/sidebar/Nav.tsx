@@ -23,7 +23,7 @@ export function Nav() {
             <li key={item.id}>
               <a
                 href={`#${item.id}`}
-                className={`group flex items-center gap-3 font-mono text-sm uppercase tracking-widest transition-colors ${
+                className={`group flex items-center gap-3 font-mono text-sm uppercase tracking-widest transition-colors rounded focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent ${
                   isActive ? "text-accent" : "text-text-muted hover:text-text"
                 }`}
               >
