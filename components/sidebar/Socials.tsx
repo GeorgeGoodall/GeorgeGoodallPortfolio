@@ -30,7 +30,6 @@ export function Socials() {
       <li>
         <a
           href={`mailto:${PROFILE.email}`}
-          rel="noreferrer"
           className="inline-flex items-center hover:text-accent hover:-translate-y-0.5 transition-all duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded"
           aria-label="Email"
         >
