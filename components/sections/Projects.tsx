@@ -28,7 +28,15 @@ export function Projects() {
                   </span>
                 )}
               </header>
+              <p className="mt-1 font-mono text-xs uppercase tracking-widest text-text-muted">
+                {project.role}
+              </p>
               <p className="mt-3 text-sm text-text-muted leading-relaxed">{project.body}</p>
+              {project.roleDetail && (
+                <p className="mt-3 border-l-2 border-border pl-3 text-sm text-text-muted leading-relaxed">
+                  {project.roleDetail}
+                </p>
+              )}
               <div className="mt-4 flex flex-wrap gap-2">
                 {project.tags.map((tag) => (
                   <Tag key={tag}>{tag}</Tag>
