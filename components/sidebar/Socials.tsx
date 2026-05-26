@@ -1,3 +1,5 @@
+import { FaGithub, FaLinkedin } from "react-icons/fa";
+import { MdEmail } from "react-icons/md";
 import { PROFILE } from "@/content/profile";
 
 export function Socials() {
@@ -8,10 +10,10 @@ export function Socials() {
           href={PROFILE.socials.github}
           target="_blank"
           rel="noreferrer"
-          className="hover:text-accent transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded"
+          className="hover:text-accent hover:-translate-y-0.5 transition-all duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded"
           aria-label="GitHub"
         >
-          GitHub
+          <FaGithub className="w-5 h-5" />
         </a>
       </li>
       <li>
@@ -19,19 +21,19 @@ export function Socials() {
           href={PROFILE.socials.linkedin}
           target="_blank"
           rel="noreferrer"
-          className="hover:text-accent transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded"
+          className="hover:text-accent hover:-translate-y-0.5 transition-all duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded"
           aria-label="LinkedIn"
         >
-          LinkedIn
+          <FaLinkedin className="w-5 h-5" />
         </a>
       </li>
       <li>
         <a
           href={`mailto:${PROFILE.email}`}
-          className="hover:text-accent transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded"
+          className="hover:text-accent hover:-translate-y-0.5 transition-all duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded"
           aria-label="Email"
         >
-          Email
+          <MdEmail className="w-5 h-5" />
         </a>
       </li>
     </ul>
