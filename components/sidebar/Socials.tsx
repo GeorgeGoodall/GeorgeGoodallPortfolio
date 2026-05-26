@@ -10,7 +10,7 @@ export function Socials() {
           href={PROFILE.socials.github}
           target="_blank"
           rel="noreferrer"
-          className="hover:text-accent hover:-translate-y-0.5 transition-all duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded"
+          className="inline-flex items-center hover:text-accent hover:-translate-y-0.5 transition-all duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded"
           aria-label="GitHub"
         >
           <FaGithub className="w-5 h-5" />
@@ -21,7 +21,7 @@ export function Socials() {
           href={PROFILE.socials.linkedin}
           target="_blank"
           rel="noreferrer"
-          className="hover:text-accent hover:-translate-y-0.5 transition-all duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded"
+          className="inline-flex items-center hover:text-accent hover:-translate-y-0.5 transition-all duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded"
           aria-label="LinkedIn"
         >
           <FaLinkedin className="w-5 h-5" />
@@ -30,7 +30,8 @@ export function Socials() {
       <li>
         <a
           href={`mailto:${PROFILE.email}`}
-          className="hover:text-accent hover:-translate-y-0.5 transition-all duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded"
+          rel="noreferrer"
+          className="inline-flex items-center hover:text-accent hover:-translate-y-0.5 transition-all duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded"
           aria-label="Email"
         >
           <MdEmail className="w-5 h-5" />
