@@ -27,7 +27,7 @@ export const PROJECTS: Project[] = [
   },
   {
     title: "MLUHC - Planning data platform",
-    body: "Data platform for the Ministry of Levelling Up, Housing and Communities to manage and analyze planning data. Features include data ingestion, storage, and visualization tools. Built with Python, Django, and PostgreSQL.",
+    body: "Redeveloped the map component and built a validation service for the UK government's planning data platform. Led workflow improvements across design and tech teams. Two years on the project; live at planning.data.gov.uk.",
     tags: ["Python", "Django", "PostgreSQL"],
     href: "https://www.planning.data.gov.uk/",
     githubUrl: "https://github.com/digital-land",
@@ -35,14 +35,15 @@ export const PROJECTS: Project[] = [
   },
   {
     title: "Axpo - trader cockpit",
-    body: "Internal web application for energy traders to monitor and manage their portfolios. Real-time data visualization, trade execution, and risk management features. Built with React, Node.js, and WebSocket for live updates.",
+    body: "Built trading widgets and data pipelines for Switzerland's largest energy company. Architected MSAL/interop.io auth with token refresh and 2FA, maintained Azure DevOps CI/CD, and led technical planning with Swiss stakeholders.",
     tags: ["React", "Node.js", "WebSocket"],
     href: "",
     role: "Frontend Developer",
+    status: "Private project - limited details available",
   },
   {
     title: "Lucaid - AI-powered lucid dream trainer",
-    body: "Mobile app that uses AI to help users achieve lucid dreaming. Features include dream journaling, reality check reminders, and personalized training plans. Built with React Native and integrated with OpenAI's GPT-3 for personalized content.",
+    body: "Mobile app to help users achieve lucid dreaming. Dream journaling, reality check reminders, and AI-generated training plans via GPT-3. Built in React Native.",
     tags: ["React Native", "OpenAI GPT-3"],
     href: "https://lucaid.com/",
     githubUrl: "https://github.com/GeorgeGoodall/LucAId",
@@ -50,14 +51,15 @@ export const PROJECTS: Project[] = [
   },
     {
     title: "Festival Finder - Event discovery platform",
-    body: "Web platform that helps users discover music festivals based on their preferences. Features include personalized recommendations, ticket purchasing, and social sharing. Built with Next.js, TypeScript, Supabase for backend, Stripe for payments, Inngest for background jobs, and Claude API for recommendation engine.",
+    body: "Full-stack platform for discovering music festivals. Claude-powered recommendations, Stripe ticketing, Inngest background jobs, and Supabase for the backend.",
     tags: ["Next.js", "TypeScript", "Supabase", "Stripe", "Inngest", "Claude API"],
-    status: "Work in progress",
+    status: "Work in progress", 
+    githubUrl: "https://github.com/GeorgeGoodall/festivalFinder",
     role: "Solo Developer",
   },
   {
     title: "Grounded - Short form content blocker",
-    body: "android app that blocks short-form content on social media platforms to promote healthier online habits. Customizable filters and scheduling features. Built with JavaScript and the WebExtensions API.",
+    body: "Android app that blocks short-form content on social media. Customisable filters and scheduling.",
     tags: ["flask"],
     href: "",
     githubUrl: "https://github.com/GeorgeGoodall/Grounded",
@@ -76,7 +78,7 @@ export const PROJECTS: Project[] = [
     tags: [],
     href: "",
     role: "Solo Developer",
-    roleDetail: "Built a web-based emotional recognition training tool for Cardiff University Psychology department. The tool features user authentication, progress tracking, and data anonymisation. It also includes email workflows to support user engagement and retention. The project was successful, leading to two contract extensions.",
+    roleDetail: "Maintained and extended an emotion recognition training platform for Cardiff University's Neuro Development Assessment Unit. Auth, progress tracking, data anonymisation, and email workflows. Contract grew to include the NDAU department website and a Unity/C# frustration-management game.",
   },
 
 ];
