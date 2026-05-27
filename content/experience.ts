@@ -8,7 +8,7 @@ export type Experience = {
 
 export const EXPERIENCE: Experience[] = [
   {
-    dates: "Apr 2025 — Jan 2026",
+    dates: "Apr 2025 - Jan 2026",
     role: "Senior Developer",
     client: "Axpo Energy Trading Platform (via Scott Logic)",
     summary:
@@ -16,15 +16,15 @@ export const EXPERIENCE: Experience[] = [
     tags: ["TypeScript", "React", "Node", "Python", "AWS", "Azure", "PostgreSQL", "Snowflake"],
   },
   {
-    dates: "Apr 2023 — Apr 2025",
+    dates: "Apr 2023 - Apr 2025",
     role: "Senior Developer",
-    client: "Planning Data Platform — UK Government (via Scott Logic)",
+    client: "Planning Data Platform - UK Government (via Scott Logic)",
     summary:
       "Redeveloped the map component for the DLUHC planning data platform, built a validation service in Node, and led cross-team workflow improvements with designers and user researchers.",
     tags: ["TypeScript", "React", "Node", "Python", "Flask", "FastAPI", "GitHub Actions"],
   },
   {
-    dates: "Jan 2023 — Apr 2023",
+    dates: "Jan 2023 - Apr 2023",
     role: "Back-End Developer",
     client: "DWP Welfare Data Aggregation Pipeline (via Scott Logic)",
     summary:
@@ -32,7 +32,7 @@ export const EXPERIENCE: Experience[] = [
     tags: ["Node", "MongoDB", "AWS EC2", "SQS", "microservices"],
   },
   {
-    dates: "Apr 2022 — Present",
+    dates: "Apr 2022 - Present",
     role: "Project Mentor",
     client: "Scott Logic Grad Project",
     summary:
@@ -40,7 +40,7 @@ export const EXPERIENCE: Experience[] = [
     tags: ["React", "Java", "Spring Boot", "mentoring"],
   },
   {
-    dates: "Nov 2018 — Nov 2022",
+    dates: "Nov 2018 - Nov 2022",
     role: "Full-Stack Developer",
     client: "Cardiff University (multiple departments)",
     summary:

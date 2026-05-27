@@ -2,6 +2,7 @@ import { SectionHeader } from "@/components/ui/SectionHeader";
 import { TESTIMONIALS } from "@/content/testimonials";
 
 export function Testimonials() {
+  if (!TESTIMONIALS.length) return null;
   return (
     <section id="testimonials" aria-labelledby="testimonials-title" className="scroll-mt-24">
       <SectionHeader
@@ -25,7 +26,7 @@ export function Testimonials() {
               <p className="font-serif italic text-lg text-text leading-relaxed">{t.quote}</p>
             </blockquote>
             <figcaption className="mt-4 font-mono text-xs uppercase tracking-widest text-text-muted">
-              — {t.name}, {t.role}, {t.company}
+              {t.name}, {t.role}, {t.company}
             </figcaption>
           </figure>
         ))}

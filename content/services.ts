@@ -10,14 +10,14 @@ export const SERVICES: Service[] = [
   },
   {
     title: "Full-stack product build",
-    body: "End-to-end SaaS in Next.js, TypeScript, Supabase, and Stripe — from first sketch to billed customers.",
+    body: "End-to-end SaaS in Next.js, TypeScript, Supabase, and Stripe. From first sketch to billed customers.",
   },
   {
     title: "Technical leadership",
-    body: "Architecture, code review, mentoring, and stakeholder communication — bringing senior judgement to teams that need it.",
+    body: "Architecture, code review, mentoring, and stakeholder communication. Senior judgement for teams that need it.",
   },
   {
     title: "Data & integrations",
-    body: "Pipelines, complex schema work, and third-party auth (MSAL, OAuth) — the unglamorous wiring that everything else depends on.",
+    body: "Pipelines, complex schema work, and third-party auth (MSAL, OAuth). The unglamorous wiring that everything else depends on.",
   },
 ];

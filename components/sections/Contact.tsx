@@ -35,7 +35,7 @@ export function Contact() {
     <section id="contact" aria-labelledby="contact-title" className="scroll-mt-24">
       <SectionHeader id="contact-title" label="Contact" title="Let's build something." />
       <p className="text-text-muted leading-relaxed max-w-2xl mb-8">
-        Currently taking on select freelance engagements — AI integrations, full-stack SaaS, and
+        Currently taking on select freelance engagements: AI integrations, full-stack SaaS, and
         senior consulting. Drop me a line and I&apos;ll get back to you within a day or two. Or reach
         me directly at{" "}
         <a
@@ -100,7 +100,7 @@ export function Contact() {
 
         <p aria-live="polite" className="text-sm">
           {status === "success" && (
-            <span className="text-accent">Thanks — I&apos;ll be in touch shortly.</span>
+            <span className="text-accent">Thanks, I&apos;ll be in touch shortly.</span>
           )}
           {status === "error" && (
             <span className="text-accent">
