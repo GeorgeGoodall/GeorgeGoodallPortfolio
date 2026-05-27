@@ -29,68 +29,61 @@ export function Projects() {
     <section id="projects" aria-labelledby="projects-title" className="scroll-mt-24">
       <SectionHeader id="projects-title" label="Projects" title="What I've shipped" />
       <div className="space-y-4">
-        {PROJECTS.map((project) => {
-          const inner = (
-            <article className="group rounded-lg border border-border p-6 transition-colors duration-200 hover:bg-bg-elev">
-              <header className="flex items-baseline justify-between gap-4">
-                <h3 className="font-serif text-2xl text-text group-hover:text-accent transition-colors">
-                  {project.title}
-                </h3>
-                <div className="flex items-center gap-3 shrink-0">
-                  {project.status && (
-                    <span className="font-mono text-xs uppercase tracking-widest text-text-muted">
-                      {project.status}
-                    </span>
-                  )}
-                  {project.href && (
-                    <a
-                      href={project.href}
-                      target="_blank"
-                      rel="noreferrer"
-                      aria-label={`${project.title} live site`}
-                      className="font-mono text-text-muted hover:text-accent transition-colors"
-                      onClick={(e) => e.stopPropagation()}
-                    >
-                      ↗
-                    </a>
-                  )}
-                  {project.githubUrl && (
-                    <a
-                      href={project.githubUrl}
-                      target="_blank"
-                      rel="noreferrer"
-                      aria-label={`${project.title} GitHub repository`}
-                      className="text-text-muted hover:text-accent transition-colors"
-                      onClick={(e) => e.stopPropagation()}
-                    >
-                      <GitHubIcon />
-                    </a>
-                  )}
-                </div>
-              </header>
-              <p className="mt-1 font-mono text-xs uppercase tracking-widest text-text-muted">
-                {project.role}
-              </p>
-              <p className="mt-3 text-sm text-text-muted leading-relaxed">{project.body}</p>
-              {project.roleDetail && (
-                <p className="mt-3 border-l-2 border-border pl-3 text-sm text-text-muted leading-relaxed">
-                  {project.roleDetail}
-                </p>
-              )}
-              <div className="mt-4 flex flex-wrap gap-2">
-                {project.tags.map((tag) => (
-                  <Tag key={tag}>{tag}</Tag>
-                ))}
+        {PROJECTS.map((project) => (
+          <article
+            key={project.title}
+            className="group rounded-lg border border-border p-6 transition-colors duration-200 hover:bg-bg-elev"
+          >
+            <header className="flex items-baseline justify-between gap-4">
+              <h3 className="font-serif text-2xl text-text group-hover:text-accent transition-colors">
+                {project.title}
+              </h3>
+              <div className="flex items-center gap-3 shrink-0">
+                {project.status && (
+                  <span className="font-mono text-xs uppercase tracking-widest text-text-muted">
+                    {project.status}
+                  </span>
+                )}
+                {project.href && (
+                  <a
+                    href={project.href}
+                    target="_blank"
+                    rel="noreferrer"
+                    aria-label={`${project.title} live site`}
+                    className="font-mono text-text-muted hover:text-accent transition-colors"
+                  >
+                    ↗
+                  </a>
+                )}
+                {project.githubUrl && (
+                  <a
+                    href={project.githubUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    aria-label={`${project.title} GitHub repository`}
+                    className="text-text-muted hover:text-accent transition-colors"
+                  >
+                    <GitHubIcon />
+                  </a>
+                )}
               </div>
-            </article>
-          );
-
-          return (
-            <div key={project.title}>
-              {inner}
+            </header>
+            <p className="mt-1 font-mono text-xs uppercase tracking-widest text-text-muted">
+              {project.role}
+            </p>
+            <p className="mt-3 text-sm text-text-muted leading-relaxed">{project.body}</p>
+            {project.roleDetail && (
+              <p className="mt-3 border-l-2 border-border pl-3 text-sm text-text-muted leading-relaxed">
+                {project.roleDetail}
+              </p>
+            )}
+            <div className="mt-4 flex flex-wrap gap-2">
+              {project.tags.map((tag) => (
+                <Tag key={tag}>{tag}</Tag>
+              ))}
             </div>
-          );
-        })}
+          </article>
+        ))}
       </div>
     </section>
   );
