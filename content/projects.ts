@@ -22,6 +22,7 @@ export const PROJECTS: Project[] = [
     body: "Full-stack SaaS that prepares and reviews funding applications against fund criteria. Multi-stage Claude pipeline for criteria extraction, fund matching, and scored feedback. Stripe billing, Inngest background jobs, and community fund sharing with admin approval.",
     tags: ["Next.js", "TypeScript", "Supabase", "Stripe", "Inngest", "Claude API"],
     status: "Work in progress",
+    githubUrl: "https://github.com/GeorgeGoodall/FunderReady",
     role: "Solo Developer",
   },
   {
@@ -29,6 +30,7 @@ export const PROJECTS: Project[] = [
     body: "Data platform for the Ministry of Levelling Up, Housing and Communities to manage and analyze planning data. Features include data ingestion, storage, and visualization tools. Built with Python, Django, and PostgreSQL.",
     tags: ["Python", "Django", "PostgreSQL"],
     href: "https://www.planning.data.gov.uk/",
+    githubUrl: "https://github.com/digital-land",
     role: "Backend Developer",
   },
   {
@@ -43,6 +45,7 @@ export const PROJECTS: Project[] = [
     body: "Mobile app that uses AI to help users achieve lucid dreaming. Features include dream journaling, reality check reminders, and personalized training plans. Built with React Native and integrated with OpenAI's GPT-3 for personalized content.",
     tags: ["React Native", "OpenAI GPT-3"],
     href: "https://lucaid.com/",
+    githubUrl: "https://github.com/GeorgeGoodall/LucAId",
     role: "Full-stack Developer",
   },
     {
@@ -57,7 +60,7 @@ export const PROJECTS: Project[] = [
     body: "android app that blocks short-form content on social media platforms to promote healthier online habits. Customizable filters and scheduling features. Built with JavaScript and the WebExtensions API.",
     tags: ["flask"],
     href: "",
-    githubUrl: "https://github.com/eorgegelliot/grounded",
+    githubUrl: "https://github.com/GeorgeGoodall/Grounded",
     role: "Solo Developer",
   },
   {
