@@ -6,7 +6,7 @@ export type Service = {
 export const SERVICES: Service[] = [
   {
     title: "AI integration",
-    body: "Claude API work: multi-stage pipelines, RAG, evaluation harnesses, and production-grade prompt design.",
+    body: "Claude API work: multi-stage pipelines, production-grade prompt design, and AI feature integration.",
   },
   {
     title: "Full-stack product build",
