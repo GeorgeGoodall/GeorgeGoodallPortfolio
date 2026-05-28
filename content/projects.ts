@@ -12,14 +12,14 @@ export type Project = {
 export const PROJECTS: Project[] = [
   {
     title: "MyJourney",
-    body: "Multi-language web platform helping users process unfulfilled wishes for children. Auth, progress tracking, data anonymisation, and email workflows. Built for the Cardiff University Psychology department; contract extended twice.",
+    body: "Multi-language web platform helping users process unfulfilled wishes for children. Auth, progress tracking, data anonymisation, and email workflows. In production for 4+ years, still serving real users. Built solo for the Cardiff University Psychology department; contract extended twice.",
     tags: ["React", "Node", "SQL"],
     href: "https://myjourney.pt",
     role: "Solo Developer",
   },
   {
     title: "FunderReady",
-    body: "Full-stack SaaS that prepares and reviews funding applications against fund criteria. Multi-stage Claude pipeline for criteria extraction, fund matching, and scored feedback. Stripe billing, Inngest background jobs, and community fund sharing with admin approval.",
+    body: "Full-stack SaaS I'm building solo to prepare and review funding applications against fund criteria. Multi-stage Claude pipeline for criteria extraction, fund matching, and scored feedback. Stripe billing, Inngest background jobs, and community fund sharing with admin approval.",
     tags: ["Next.js", "TypeScript", "Supabase", "Stripe", "Inngest", "Claude API"],
     status: "Work in progress",
     githubUrl: "https://github.com/GeorgeGoodall/FunderReady",
@@ -51,7 +51,7 @@ export const PROJECTS: Project[] = [
   },
     {
     title: "Festival Finder - Event discovery platform",
-    body: "Full-stack platform for discovering music festivals. Claude-powered recommendations, Stripe ticketing, Inngest background jobs, and Supabase for the backend.",
+    body: "Full-stack platform I'm building solo for discovering music festivals. Claude-powered recommendations, Stripe ticketing, Inngest background jobs, and Supabase for the backend.",
     tags: ["Next.js", "TypeScript", "Supabase", "Stripe", "Inngest", "Claude API"],
     status: "Work in progress", 
     githubUrl: "https://github.com/GeorgeGoodall/festivalFinder",
@@ -59,7 +59,7 @@ export const PROJECTS: Project[] = [
   },
   {
     title: "Grounded - Short form content blocker",
-    body: "Android app that blocks short-form content on social media. Customisable filters and scheduling.",
+    body: "Android app I built to block short-form content on social media. Customisable filters and scheduling.",
     tags: ["flask"],
     href: "",
     githubUrl: "https://github.com/GeorgeGoodall/Grounded",
