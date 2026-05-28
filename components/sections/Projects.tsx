@@ -34,13 +34,13 @@ export function Projects() {
             key={project.title}
             className="group rounded-lg border border-border p-6 transition-colors duration-200 hover:bg-bg-elev"
           >
-            <header className="flex items-baseline justify-between gap-4">
+            <header className="flex flex-col gap-2 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4">
               <h3 className="font-serif text-2xl text-text group-hover:text-accent transition-colors">
                 {project.title}
               </h3>
-              <div className="flex items-center gap-3 shrink-0">
+              <div className="flex items-center gap-3 order-first sm:order-none">
                 {project.status && (
-                  <span className="font-mono text-xs uppercase tracking-widest text-text-muted">
+                  <span className="font-mono text-xs text-text-muted opacity-50">
                     {project.status}
                   </span>
                 )}
