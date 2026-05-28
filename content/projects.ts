@@ -45,7 +45,7 @@ export const PROJECTS: Project[] = [
     title: "Lucaid - AI-powered lucid dream trainer",
     body: "Mobile app to help users achieve lucid dreaming. Dream journaling, reality check reminders, and AI-generated training plans via GPT-3. Built in React Native.",
     tags: ["React Native", "OpenAI GPT-3"],
-    href: "https://lucaid.com/",
+    href: "https://lucaid.co.uk/",
     githubUrl: "https://github.com/GeorgeGoodall/LucAId",
     role: "Full-stack Developer",
   },
@@ -71,6 +71,7 @@ export const PROJECTS: Project[] = [
     tags: ["Node.js", "MongoDB", "AWS EC2", "SQS"],
     href: "",
     role: "Backend Developer",
+    status: "Private project - limited details available",
   },
   {
     title: "Cardiff emotional recognition training",

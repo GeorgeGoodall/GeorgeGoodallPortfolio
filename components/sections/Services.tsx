@@ -3,6 +3,7 @@ import { Card } from "@/components/ui/Card";
 import { SERVICES } from "@/content/services";
 
 export function Services() {
+  if (!SERVICES.length) return null;
   return (
     <section id="services" aria-labelledby="services-title" className="scroll-mt-24">
       <SectionHeader id="services-title" label="Services" title="How I can help" />

@@ -3,6 +3,7 @@ import { Tag } from "@/components/ui/Tag";
 import { EXPERIENCE } from "@/content/experience";
 
 export function Experience() {
+  if (!EXPERIENCE.length) return null;
   return (
     <section id="experience" aria-labelledby="experience-title" className="scroll-mt-24">
       <SectionHeader id="experience-title" label="Experience" title="Where I've worked" />
