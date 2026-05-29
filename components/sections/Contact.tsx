@@ -35,16 +35,17 @@ export function Contact() {
     <section id="contact" aria-labelledby="contact-title" className="scroll-mt-24">
       <SectionHeader id="contact-title" label="Contact" title="Let's build something." />
       <p className="text-text-muted leading-relaxed max-w-2xl mb-8">
-        Currently taking on select freelance engagements: AI integrations, full-stack SaaS, and
-        senior consulting. Drop me a line and I&apos;ll get back to you within a day or two. Or reach
-        me directly at{" "}
+        Currently taking on select freelance engagements: enterprise systems, AI integrations, and
+        full-stack SaaS.{" "}
         <a
-          href={`mailto:${PROFILE.email}`}
+          href={PROFILE.socials.linkedin}
+          target="_blank"
+          rel="noopener noreferrer"
           className="text-text underline decoration-accent underline-offset-4 hover:text-accent rounded focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
         >
-          {PROFILE.email}
+          Connect on LinkedIn
         </a>
-        .
+        , or reach out with the contact form below.
       </p>
 
       <form onSubmit={onSubmit} className="space-y-4 max-w-xl" noValidate>
