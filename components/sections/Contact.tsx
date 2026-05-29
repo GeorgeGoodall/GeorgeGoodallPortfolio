@@ -11,6 +11,7 @@ export function Contact() {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [message, setMessage] = useState("");
+  const [website, setWebsite] = useState("");
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -19,13 +20,14 @@ export function Contact() {
       const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name, email, message }),
+        body: JSON.stringify({ name, email, message, website }),
       });
       if (!res.ok) throw new Error("Request failed");
       setStatus("success");
       setName("");
       setEmail("");
       setMessage("");
+      setWebsite("");
     } catch {
       setStatus("error");
     }
@@ -49,6 +51,19 @@ export function Contact() {
       </p>
 
       <form onSubmit={onSubmit} className="space-y-4 max-w-xl" noValidate>
+        {/* Honeypot: visually hidden, only bots fill this */}
+        <div style={{ position: "absolute", left: "-9999px", width: "1px", height: "1px", overflow: "hidden" }} aria-hidden="true">
+          <label htmlFor="website">Website</label>
+          <input
+            id="website"
+            name="website"
+            type="text"
+            tabIndex={-1}
+            autoComplete="off"
+            value={website}
+            onChange={(e) => setWebsite(e.target.value)}
+          />
+        </div>
         <div>
           <label htmlFor="name" className="block font-mono text-xs uppercase tracking-widest text-text-muted mb-1">
             Name
