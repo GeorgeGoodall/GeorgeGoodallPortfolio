@@ -11,10 +11,10 @@ export const EXPERIENCE: Experience[] = [
   {
     dates: "Apr 2025 - Jan 2026",
     role: "Senior Developer",
-    client: "Axpo Energy Trading Platform (via Scott Logic)",
-    url: "https://www.axpo.com",
+    client: "European Energy Trading Platform (via Scott Logic)",
+    url: "",
     summary:
-      "Built advanced trading widgets, architected data pipelines, and led MSAL/interop.io auth flows for Switzerland's largest energy company. Owned Azure DevOps CI/CD and Swiss stakeholder demos.",
+      "Built advanced trading widgets, architected data pipelines, and led MSAL/interop.io auth flows for one of Europe's largest energy companies. Owned Azure DevOps CI/CD and international stakeholder demos.",
     tags: ["TypeScript", "React", "Node", "Python", "AWS", "Azure", "PostgreSQL", "Snowflake"],
   },
   {

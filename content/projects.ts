@@ -34,8 +34,8 @@ export const PROJECTS: Project[] = [
     role: "Backend Developer",
   },
   {
-    title: "Axpo - trader cockpit",
-    body: "Built trading widgets and data pipelines for Switzerland's largest energy company. Architected MSAL/interop.io auth with token refresh and 2FA, maintained Azure DevOps CI/CD, and led technical planning with Swiss stakeholders.",
+    title: "Trader cockpit - energy trading platform",
+    body: "Built trading widgets and data pipelines for one of Europe's largest energy companies. Architected MSAL/interop.io auth with token refresh and 2FA, maintained Azure DevOps CI/CD, and led technical planning with international stakeholders.",
     tags: ["React", "Node.js", "WebSocket"],
     href: "",
     role: "Frontend Developer",

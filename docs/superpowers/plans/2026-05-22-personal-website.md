@@ -290,9 +290,9 @@ export const EXPERIENCE: Experience[] = [
   {
     dates: "Apr 2025 — Jan 2026",
     role: "Senior Developer",
-    client: "Axpo Energy Trading Platform (via Scott Logic)",
+    client: "European Energy Trading Platform (via Scott Logic)",
     summary:
-      "Built advanced trading widgets, architected data pipelines, and led MSAL/interop.io auth flows for Switzerland's largest energy company. Owned Azure DevOps CI/CD and Swiss stakeholder demos.",
+      "Built advanced trading widgets, architected data pipelines, and led MSAL/interop.io auth flows for one of Europe's largest energy companies. Owned Azure DevOps CI/CD and international stakeholder demos.",
     tags: ["TypeScript", "React", "Node", "Python", "AWS", "Azure", "PostgreSQL", "Snowflake"],
   },
   {
@@ -754,8 +754,8 @@ export function About() {
         <p>
           I'm a senior full-stack developer who builds AI-powered products end to end. For the
           last three years I've been a consultant at <span className="text-text">Scott Logic</span>,
-          deployed onto high-stakes work for clients like the largest energy company in
-          Switzerland and the UK government — building trading widgets, data pipelines, and
+          deployed onto high-stakes work for clients like one of Europe's largest energy
+          companies and the UK government — building trading widgets, data pipelines, and
           public-facing planning tools.
         </p>
         <p>

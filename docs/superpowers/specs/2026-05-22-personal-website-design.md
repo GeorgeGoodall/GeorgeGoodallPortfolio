@@ -51,7 +51,7 @@ Single column. Sidebar content collapses into a stacked hero at the top of the p
    - *Technical leadership* — architecture, mentoring, stakeholder communication.
    - *Data & integrations* — pipelines, schema work, third-party auth (e.g. MSAL).
 3. **Experience** — timeline-style list of 5 entries pulled from CV:
-   - Axpo Energy trading platform (Apr 2025 – Jan 2026)
+   - European Energy trading platform (Apr 2025 – Jan 2026)
    - Planning Data Platform / DLUHC (Apr 2023 – Apr 2025)
    - DWP Welfare Data Aggregation Pipeline (Jan – Apr 2023)
    - Scott Logic Grad Project Mentor (Apr 2022 – Present)
