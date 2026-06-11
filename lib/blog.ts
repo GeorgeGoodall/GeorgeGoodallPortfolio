@@ -60,8 +60,8 @@ function parsePost(file: string): InternalPost {
   }
   const date = normalizeDate(data.date, file);
 
-  if (data.cover !== undefined && typeof data.cover !== "string") {
-    throw new Error(`Blog post "${file}": "cover" must be a string path.`);
+  if (data.cover !== undefined && (typeof data.cover !== "string" || data.cover.trim() === "")) {
+    throw new Error(`Blog post "${file}": "cover" must be a non-empty string path.`);
   }
   if (data.cover && (typeof data.coverAlt !== "string" || data.coverAlt.trim() === "")) {
     throw new Error(`Blog post "${file}": "coverAlt" is required when "cover" is set.`);
