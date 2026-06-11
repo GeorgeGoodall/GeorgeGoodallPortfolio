@@ -5,6 +5,8 @@ import type { Metadata } from "next";
 import { getAllSlugs, getPostBySlug, formatPostDate } from "@/lib/blog";
 import { Tag } from "@/components/ui/Tag";
 import { Prose } from "@/components/blog/Prose";
+import { PlaceholderCover } from "@/components/blog/PlaceholderCover";
+import { ArticleCTA } from "@/components/blog/ArticleCTA";
 
 export const dynamicParams = false;
 
@@ -49,8 +51,8 @@ export default async function BlogPostPage({ params }: PostPageProps) {
         <span aria-hidden="true">← </span>All writing
       </Link>
 
-      {post.cover && (
-        <div className="relative mt-8 aspect-[16/9] w-full overflow-hidden rounded-lg border border-border">
+      <div className="relative mt-8 aspect-[16/9] w-full overflow-hidden rounded-lg border border-border">
+        {post.cover ? (
           <Image
             src={post.cover}
             alt={post.coverAlt ?? post.title}
@@ -59,8 +61,10 @@ export default async function BlogPostPage({ params }: PostPageProps) {
             className="object-cover"
             priority
           />
-        </div>
-      )}
+        ) : (
+          <PlaceholderCover />
+        )}
+      </div>
 
       <header className="mt-8">
         <h1 className="font-serif text-4xl text-text">{post.title}</h1>
@@ -79,6 +83,9 @@ export default async function BlogPostPage({ params }: PostPageProps) {
       </header>
 
       <Prose html={post.html} className="mt-8" />
+
+      <hr className="mt-12 border-border" />
+      <ArticleCTA />
     </article>
   );
 }
