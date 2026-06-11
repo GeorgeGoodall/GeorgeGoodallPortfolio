@@ -12,7 +12,7 @@ type Props = {
 };
 
 export function Nav({ hasPosts }: Props) {
-  const items = useMemo(() => {
+  const { items, ids } = useMemo(() => {
     const all = [
       { id: "about", label: "About", visible: true },
       { id: "services", label: "Services", visible: SERVICES.length > 0 },
@@ -22,10 +22,10 @@ export function Nav({ hasPosts }: Props) {
       { id: "testimonials", label: "Testimonials", visible: TESTIMONIALS.length > 0 },
       { id: "contact", label: "Contact", visible: true },
     ];
-    return all.filter((i) => i.visible);
+    const items = all.filter((i) => i.visible);
+    return { items, ids: items.map((i) => i.id) };
   }, [hasPosts]);
 
-  const ids = useMemo(() => items.map((i) => i.id), [items]);
   const active = useScrollSpy(ids);
 
   return (
