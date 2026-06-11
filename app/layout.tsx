@@ -22,6 +22,7 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://georgegoodall.dev"),
   title: "George Goodall — Senior full-stack developer building AI-powered products",
   description:
     "George Goodall is a senior full-stack developer specialising in AI-powered products. Available for select freelance engagements.",
