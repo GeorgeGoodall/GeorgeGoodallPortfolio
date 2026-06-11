@@ -84,7 +84,7 @@ export default async function BlogPostPage({ params }: PostPageProps) {
 
       <Prose html={post.html} className="mt-8" />
 
-      <hr className="mt-12 border-border" />
+      <hr aria-hidden="true" className="mt-12 border-border" />
       <ArticleCTA />
     </article>
   );
