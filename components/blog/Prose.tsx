@@ -3,10 +3,10 @@ type Props = {
   className?: string;
 };
 
-export function Prose({ html, className = "" }: Props) {
+export function Prose({ html, className }: Props) {
   return (
     <div
-      className={`prose max-w-none ${className}`}
+      className={className ? `prose max-w-none ${className}` : "prose max-w-none"}
       dangerouslySetInnerHTML={{ __html: html }}
     />
   );
