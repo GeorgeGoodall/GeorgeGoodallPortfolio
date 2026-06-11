@@ -1,29 +1,37 @@
 "use client";
 
+import { useMemo } from "react";
 import { useScrollSpy } from "@/lib/scroll-spy";
 import { SERVICES } from "@/content/services";
 import { EXPERIENCE } from "@/content/experience";
 import { PROJECTS } from "@/content/projects";
 import { TESTIMONIALS } from "@/content/testimonials";
 
-const ALL_ITEMS: { id: string; label: string; visible?: boolean }[] = [
-  { id: "about", label: "About" },
-  { id: "services", label: "Services", visible: SERVICES.length > 0 },
-  { id: "experience", label: "Experience", visible: EXPERIENCE.length > 0 },
-  { id: "projects", label: "Projects", visible: PROJECTS.length > 0 },
-  { id: "testimonials", label: "Testimonials", visible: TESTIMONIALS.length > 0 },
-  { id: "contact", label: "Contact" },
-];
+type Props = {
+  hasPosts: boolean;
+};
 
-const ITEMS = ALL_ITEMS.filter((i) => i.visible !== false);
+export function Nav({ hasPosts }: Props) {
+  const items = useMemo(() => {
+    const all = [
+      { id: "about", label: "About", visible: true },
+      { id: "services", label: "Services", visible: SERVICES.length > 0 },
+      { id: "experience", label: "Experience", visible: EXPERIENCE.length > 0 },
+      { id: "projects", label: "Projects", visible: PROJECTS.length > 0 },
+      { id: "writing", label: "Writing", visible: hasPosts },
+      { id: "testimonials", label: "Testimonials", visible: TESTIMONIALS.length > 0 },
+      { id: "contact", label: "Contact", visible: true },
+    ];
+    return all.filter((i) => i.visible);
+  }, [hasPosts]);
 
-export function Nav() {
-  const active = useScrollSpy(ITEMS.map((i) => i.id));
+  const ids = useMemo(() => items.map((i) => i.id), [items]);
+  const active = useScrollSpy(ids);
 
   return (
     <nav aria-label="Section navigation" className="mt-12">
       <ul className="space-y-3">
-        {ITEMS.map((item) => {
+        {items.map((item) => {
           const isActive = active === item.id;
           return (
             <li key={item.id}>

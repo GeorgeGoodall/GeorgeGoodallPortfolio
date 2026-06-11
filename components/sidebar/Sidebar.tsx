@@ -3,7 +3,7 @@ import { PROFILE } from "@/content/profile";
 import { Nav } from "./Nav";
 import { Socials } from "./Socials";
 
-export function Sidebar() {
+export function Sidebar({ hasPosts }: { hasPosts: boolean }) {
   return (
     <aside className="lg:sticky lg:top-0 lg:h-screen lg:max-h-screen lg:py-24 flex flex-col justify-between py-12">
       <div>
@@ -26,7 +26,7 @@ export function Sidebar() {
         <p className="mt-3 text-sm text-text-muted max-w-md">{PROFILE.status}</p>
 
         <div className="hidden lg:block">
-          <Nav />
+          <Nav hasPosts={hasPosts} />
         </div>
       </div>
 
