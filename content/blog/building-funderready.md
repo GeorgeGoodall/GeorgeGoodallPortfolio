@@ -5,6 +5,7 @@ summary: "How I'm building a multi-stage Claude pipeline to review funding appli
 tags: ["AI", "Next.js", "Supabase"]
 cover: "/images/blog/building-funderready/cover.jpg"
 coverAlt: "FunderReady dashboard"
+draft: true
 ---
 
 FunderReady is a SaaS I'm building solo to prepare and review funding applications
