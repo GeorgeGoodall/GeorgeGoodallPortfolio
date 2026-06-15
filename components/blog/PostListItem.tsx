@@ -2,6 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Tag } from "@/components/ui/Tag";
 import { formatPostDate, type PostMeta } from "@/lib/blog";
+import { PlaceholderCover } from "@/components/blog/PlaceholderCover";
 
 type Props = {
   post: PostMeta;
@@ -15,15 +16,19 @@ export function PostListItem({ post, showCover = false }: Props) {
       className="group -mx-4 block rounded-lg border border-transparent p-4 transition-colors hover:border-border hover:bg-bg-elev focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
     >
       <article className="flex flex-col gap-4 sm:flex-row sm:items-start">
-        {showCover && post.cover && (
+        {showCover && (
           <div className="relative aspect-[16/9] w-full overflow-hidden rounded-md border border-border sm:w-40 sm:shrink-0">
-            <Image
-              src={post.cover}
-              alt={post.coverAlt ?? ""}
-              fill
-              sizes="(max-width: 640px) 100vw, 160px"
-              className="object-cover"
-            />
+            {post.cover ? (
+              <Image
+                src={post.cover}
+                alt={post.coverAlt ?? ""}
+                fill
+                sizes="(max-width: 640px) 100vw, 160px"
+                className="object-cover"
+              />
+            ) : (
+              <PlaceholderCover />
+            )}
           </div>
         )}
         <div>
