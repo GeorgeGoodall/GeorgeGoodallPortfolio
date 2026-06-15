@@ -4,7 +4,7 @@ export function ArticleCTA() {
   return (
     <aside
       aria-label="Work with George"
-      className="border-l-2 border-accent pl-4"
+      className="mt-6 border-l-2 border-accent pl-4"
     >
       <p className="font-serif text-xl text-text">
         Enjoyed this? I&apos;m available for select freelance work.
